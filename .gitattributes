@@ -1,0 +1,2 @@
+# Preserve exact file bytes on checkout for the project's SHA-256 checks.
+* -text

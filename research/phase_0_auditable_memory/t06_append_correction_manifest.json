@@ -1,0 +1,22 @@
+{
+  "completed_utc": "2026-12-11T05:06:33.024253+00:00",
+  "reason": "Initial T06 normal-append outer timer included diagnostic pickle storage serialization; the maintenance timer inside AppendCost stops before that diagnostic work.",
+  "metric": "AppendCost.elapsed_ns includes live event append, ID index update, state and cache maintenance; excludes fixture cloning and serialized-size audit.",
+  "protocol_sha256": "969df25615d04b55e11aeda152443ddde9ea5e63a876ca1d19fa9ed6a6381606",
+  "plan_sha256": "13b65b721105cd4ff114c3051fe99996266cb00e66dde89b3e93db62432f8180",
+  "code_sha256": "5375fd75146bb310985e3ad40045e1fe2b58593b08ff7983759eff1238ec44e5",
+  "prior_build_file_sha256": "237230f6885e5faf59414e1fd10c00b04759991e0e92ca1cc63c667f7991d7ed",
+  "row_count": 160,
+  "raw_trial_count": 1408,
+  "files": {
+    "summary": {
+      "name": "t06_append_corrected.csv",
+      "sha256": "ca6818fe405b4cc4fb0f78f8adcb5a0fafe0a05007d857d515bd8ee7386539b1"
+    },
+    "raw": {
+      "name": "t06_append_raw.csv",
+      "sha256": "55d9ea1719adfa6e444d656bd69de92bf51d659f27acb7c80789b9310d92ebdd"
+    }
+  },
+  "command": "python -B -m experiments.feasibility.evaluate_normal_append --output research/phase_0_auditable_memory"
+}

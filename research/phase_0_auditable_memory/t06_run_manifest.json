@@ -1,0 +1,42 @@
+{
+  "completed_utc": "2026-12-11T05:03:33.988005+00:00",
+  "protocol": "research/phase_0_auditable_memory/06_experiment_protocol.md",
+  "protocol_sha256": "969df25615d04b55e11aeda152443ddde9ea5e63a876ca1d19fa9ed6a6381606",
+  "plan_sha256": "13b65b721105cd4ff114c3051fe99996266cb00e66dde89b3e93db62432f8180",
+  "seed": 20261128,
+  "student_count": 11563,
+  "real_sample_count": 18,
+  "synthetic_sequence_count": 2,
+  "revision_request_count": 120,
+  "result_rows": 960,
+  "timing_rows": 8448,
+  "build_rows": 160,
+  "memory_rows": 24,
+  "python": "3.14.6 (tags/v3.14.6:c63aec6, Jun 10 2026, 10:26:10) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "code_sha256": {
+    "evaluate_repair_cost.py": "0029696cb854c0a433ec9c7aca2759ec35ceb1148a9491f51e3c17faca225b46",
+    "revision_baselines.py": "ab58d9ab9eb69883622c6dcbbbf4a90272cebec59ce5129f52a54eee3af11830",
+    "repair_baselines.py": "81fbc3becf0ce434b507ab81276a3fb0e0a4ee45e8fe49069206726a0f7cf20b",
+    "revision_scenarios.py": "c4e2b9443387f7f38df8a86708355da08a5505ecbdce430735187e2b57996015"
+  },
+  "files": {
+    "results": {
+      "path": "07_baseline_results.csv",
+      "sha256": "a5376799c96f2129a88704639429c78be27b35455ed7c0a82bcb349c11860778"
+    },
+    "timing": {
+      "path": "t06_timing_raw.csv",
+      "sha256": "7568be180da4e9c9e97b43fa13e5183ddf86076bd764fc1fa87ba72a610f6912"
+    },
+    "build": {
+      "path": "t06_build_costs.csv",
+      "sha256": "237230f6885e5faf59414e1fd10c00b04759991e0e92ca1cc63c667f7991d7ed"
+    },
+    "memory": {
+      "path": "t06_memory.csv",
+      "sha256": "c9a812363be2284f3d2f825fbc2de637586fdac8ace24143ecb436670c5c5bc4"
+    }
+  },
+  "command": "python -B -m experiments.feasibility.evaluate_repair_cost --output research/phase_0_auditable_memory"
+}

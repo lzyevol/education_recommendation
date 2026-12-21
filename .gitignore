@@ -1,0 +1,62 @@
+# Python and local configuration
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+/.upload-temp-*/
+/.snapshot-assets/
+
+# Raw and processed datasets, archives, local databases and event streams.
+/data/
+*.jsonl
+*.parquet
+*.sqlite*
+*.db
+*.db-*
+*.bin
+*.log
+*.zip
+*.gz
+*.7z
+*.tar
+*.pkl
+*.npz
+*.npy
+
+# Experiment files can contain individual answers even in JSON or Markdown.
+# Keep reports, aggregate plots and selected summary tables only.
+/experiments/results/**
+!/experiments/results/**/
+!/experiments/results/**/*.md
+/experiments/results/**/cases/
+/experiments/results/system/
+/experiments/results/demo/*.md
+/experiments/results/phase_a_wiring/
+/experiments/results/pilot_*/
+!/experiments/results/**/profile_brier.png
+!/experiments/results/**/reliability.png
+!/experiments/results/**/calibration.png
+!/experiments/results/**/return_rate_by_gap.png
+!/experiments/results/diagnostics/*/brier_by_history_length.png
+!/experiments/results/diagnostics/*/calibration_by_prediction_bucket.png
+!/experiments/results/bkt_refit*/selection_curve.csv
+!/experiments/results/phase_a_step2_audit*/profile_brier.csv
+!/experiments/results/priors/report.json
+!/experiments/results/recommendation/wo_b/churn_audit.json
+
+# Research notes and literature are shared. Student selections, raw timings,
+# event-level benchmarks and inventories of the local dataset stay local.
+/research/**/*.json
+/research/**/*.csv
+/research/**/*.sha256
+!/research/phase_0_auditable_memory/04_research_gap_matrix.csv
+!/research/phase_0_auditable_memory/t06_run_manifest.json
+!/research/phase_0_auditable_memory/t06_append_correction_manifest.json

@@ -1,0 +1,5 @@
+# Optional packages for data exploration, offline experiments and plots.
+# demo.py uses only the Python 3.10+ standard library.
+matplotlib
+numpy
+pandas
